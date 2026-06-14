@@ -1,4 +1,4 @@
-# Casino Enterprise Network Design and Implementation
+# Casino Enterprise Network Design and Implementation (Work in Progress)
 
 This project demonstrates the design and implementation of a multi-floor enterprise network for a casino environment using Cisco Packet Tracer.
 
